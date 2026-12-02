@@ -1,0 +1,210 @@
+{
+ "id": "resp_028b824a11723e57006b0fe8823a4c87d0acf955539414e7c0",
+ "access_programs": {
+  "cyber": "standard"
+ },
+ "created_at": 1796204674.0,
+ "error": null,
+ "incomplete_details": null,
+ "instructions": null,
+ "metadata": {},
+ "model": "gpt-6-astra",
+ "object": "response",
+ "output": [
+  {
+   "id": "rs_028b824a11723e57006b0fe8939e5487d0bd67c63d44355d9b",
+   "summary": [],
+   "type": "reasoning",
+   "content": [],
+   "encrypted_content": "gAAAAABrD-iTQsSzaMwFGm8Ic_PLeBzC2JXrutedYugvX4osSbYxjYx11wqeEvbEkvWtHwMpTD6gtsZWDXk9C57oB6ANvaNCt5pNPSwdbUmniDX1Pu12d_h0xQmW2XgouQtRhJyEoKtCloMYkKLUTSZZTzMXv12tiH3RFkmR5hus6kHYEoARLwk1ue6GJq82X_AR44xERzrHVfk70_nMjCrHPflclSgvWXJzjLIPE2PIny1ByyFdp5PatQ9YxMXawTz6egRUjPv8VxvAbQnqlZp9IIlz7h8TbLgx5uTImS-2pUT-c0j9gCZCCluMXHs4evW2kuYH8pmXvMpFZjwbIBsWVuWsWzR14Kl6I4UOwAqhsycRdihyaCCAXZ4Kk_9QIsQO7ajLLea9A7CGIgUyF2UQRPMZUsvYhRqwtR-_ym-8xqrB5ERE0ODJxqK_VEJck4bT39Zdk7ovtWaiD2rRaueFzmgyF752pvcQIfY_IyBDa5_nSJTwfjrnbGICdNnHCDy0QvAYjvZlYv4w5GtD2B9kVqTVqURwBU5-ULOmZy-PjOPDgY36gTsdOTuheVjjssTF7JojP9ooxCDNMKQ3U5rVG3IQkw26-0NSB_hslZxSQVgBImFgFzK_aqRhoq7Oiya8u3sBVW5p8TdEmSICxJB3urgk6Q4LZplzl4QZK0-xtoKT62GFoOoENOw1yeBZf7S47-wUwSNcSJ-eAehIvpWOo4N-lZyvq0waKZy9mbkrs-c0ZPKdPH0yiddwZSNwY1Ds09rfhCYHMTq5qqxciwbbaVHsr61AX40EYntf-z-YQfpGYtNSGUk72J7KjmCPpji186a9UQQtsAnEWjehvmI79EGfLGqF3fXiQ329b2B0mHdaphHW5dDaQqXmMQctAgfQLDfE09v8ATsuf43JLngivtodbrtS_bijWj9MBP3qKY7kkJpbWiS89h2Jhi3Nd5yKF8JquxH8KqyS5_FFzMndxwV8lACl8IL36lU6euzasTCkK3YYEnhLsyVq3JWJXs5CM0C9bB7Da3XwL_NTkFfMqzGJLKlWbOS-QgHwm6o6Hbwm0Scjw-WEy6xkHPXfxbv_SC-OVV02kaEbCgxH8dAVPZf9JCgExCR1KeTs0NFOTPFtFBZMnvPc0SZnOGMT5peoXQiJYTrDmYHjSofuE8hEfkxfz903t3iXwk5NrACh18clUNKLOdDjaJNOCXidmw7QExycVPU9xYGkNvjZZFbFz8lwzfQhhkYPtH3VDn26XHgMCA6DATrpk7CZ5Mg2Or3mnSeyCNYSUVNmpduaMYXCItZO3FD083YXy8m7PUBeUOlDHqakziyWPAPXc-LgPmwrgfMmd5Jx-jjdXMru4vkN8Vx1_SES6ShqmBSJ-C45TFeJScbhqw_3NJlmzAk8qHN1YFhvHz4OZ34grFYgh4yWFx6QpmenRg_NSjO6S56wQW9nSY5KnYDLvwY6_XzRFWDEwl4wR102J9yRhFNJ0cMuRdzKItFhFpLidkCs_pobPzndXOjXRZFaKiexTFrmT-7jOGfRr06ol7qNiHIHTsyIaBZaJ-gF3_lQf0OXqJlUGvGXlV1jczF27rDqFaGkrXhgcenqtsXowaDOuoPzPRn8V-KBUJJFf_nwuEGsMeHn2FaKodWnyglLz9Ab9cCBqv5a7XrQdHyW09s8EamJh6JMGBoR_CFejEhrQpZG4dUrLG_ps_uMtPpSb-vgRXrkSeSCW2nA639rUn7meteyWDZYzybywXq1wpQ3hEcfdPjZ7gsuChNmySJ_aygU-RxpTqoWOIQKpFbvZ5Be4VT3qTjT2gWy1FnHIHhGHctZBkGksCmvDMq_gPlg7V4IoQNQUL183-Q2Nd2ysNLqmkPumIaL_N9b_k2WTIOEz_BZSffwkdsHMFt1WycgrHxh4OLQrNzLbiv3mtB_ujBzfVWa9Sr3raFIOIXzwxIjwfY06LyvI98pvLtg1agIHai0CYdnIv8naiX2Xi10G_ldTwaFjcPeTUwThiQazOu0mvAp_jVVqPxktVKIl7IYR8IG_yJcD1oNpWdvzPpxmxuY8xnzuBKs6jLW1DE1mP53RZZ3peQdiNqmH7yx80NjNoXtJIgTrnBjhyh7wJUMo_ogHuuaQIVPNfqsEdMujQhYE-vkOPc0Asr4jCV01ZoMEwM-OPWGrX7Tr6ZToDuqUiKkn5NfO3jfm3cEkW51XHsuHRKtUuEgt5uzqfBcB9qAer6aI6j-rQFf6qNNtZY7d1WYQePWEDqHtWQpt7-VdaycqNkGb_QiqeVD5BJiy9HDePTxxZwXpWVo9hUWPwf9SX5VKiper0P7Vo8fbKGwYySnzhmfwW4rioToV2eF38fakQShJDgMDFs0c2ieHd7AuPoPijDUpJoy-H3-CYjlzUwNvy3KyJwd-gSX4IRSuVMoGOqr3DsdGSIV0nDdJa14ydTmCiO7zK4fWWXb-lGHcCFCJAL6uRbNqXAFtldg3RUAeDjnFt5iz6scGTapVJye_eKdEnjLkrPHpH_iPZCozn8a2HsXetTwayGe4gAKPULTctD-ekxqjEuQTxa85joasCfYeWc4L-ereEXl2-JZIdYdpLfxUr7GdJB-UweRCzili4AW4pGEoXIgCedTcEvqRcenTAn6gn_L3BFvQAVibTAEqa5Oqf6ankJjCVjq0iMYBe85PDafKEbniLA4c9xMlqhunjWOnhV8LFEEFBH_ZXXsQ_bUrdrhpI4923ZTaajmxtEDhZHjy5agKceDI_f1Y4zpXd76GIALXw_UY3k0X1Ob8SFjOm1uYS9oceEo88PJPUNWKDnnSWTNMaQyhk58R-ab1ZsU6WO33k62F3co8uObWop4HyVmkEsB0J2FrRQtUIkkTWgNpFyZAAaF-aPuz3vx3PsMa7X4I96aLv8wj6JuQZuS-_JmNPMT49Y_g52QijP46DaWtSYZi9zUG40AGkkz9gTumVE5EJmAVN7O9tQuiBkViv1eISm-Uz4smJtOGjlt58Er3mk_rmS4k7IHgD_2ZHrSalPO9mQNAjeGHelgX9mOgMjQIQiCFsguRDP3uPBbsUb1D-_xEMsTWAluGx7oo2Mt4l2LpFyS4oZMZFEnOxk4Ugz53PnOAUrelcsXfa7LxT0Q1haAJsyGmO2PC55iCfz5gwVP8gdU-O4tMTmV5YPXCn4yUljMfp-ATFjPwNtqL7NSoOboUK4yjXmcfVdc8lD1-PzRFD4KpshHgRv1ZNbnzCUvjhi3GIFRXGz3BxD7SKLEbV9Fv5KA5T6bnSGPcTvJ7CR7KkF_2N329qTCvGqGzvczRRsLW0nvLAS9_WRT838qbHDO8BBPVfdhMc5QOm8kL-s4W0kwdqY8l8fCipN7gOwoFntPUESddi4c8v6Bs9l2BLDipzb06rMYfTqDbFswiL4Fqr0Kyw7cb5oC0O6jweeXsBL7RJ0kpyAb_OZh3l0DMxU36_5mGy_FQIScSCs_3t-td9ElICDo6wD0VnOIODmx1D0EaO0kMTTmxaaVaPRLy5OHnnxh5ll1jJktTNL7nVuTq8Q2nEeykh8dB4wPJ7_ZkbVYXXuD34rCsWbynXiw0XXqLzkcQWshm5GHsnLUWCLupXGgng_NUwQa2TCd91UjcB4b07tK5qHJjNn_NNGaEbbN_uA3IPrEy6IOH3vzvFJ8hI5BdoYQgIolU1b_qzKlhgnQitsrv9hIpvcESk0YTBXY0Wg8fndtk_WVICvIkgtONOlQFcISj0OywYa7AjQumc3XsqJGt7PExQSdnvKZhz813wakcQmzXzXsp4tlPazveZ_UiUNJA1iU9jRuRzCf9veM1NmPIbXvAhgE8E5bRguwMbv_WCOs9d9p-Qj-Be7ESpwh77DUxvBJkRiYn0V7UChH5Gw2tYWz2EsPXTWGZuQBgwIPPgBZS3GkZQt6nQAkgvW7Xzzswgob9sRpATbxALUVCQy0mNNbs96lUbCgEYquLOw7mZJaOmONUeqFkctilZer0v4z4oTsbgUEwEdFyODp9tFDgISSomBg5eqgzL0lb-9rwc3gYvwsTRUsZJraRdHjvnpD7MJrTvlqf4F-CDtKF6ch8fOB9oZV6Yo5bIyOWuX1KAQ69yEyMhbXoe-8hHZ4cYfPRRfEWDxieJCUCJJovjgQw23BLNvj5KbrI4dQF4zGg3THIminavqGG3fb6BFI7v-nJJIbp0g4TTrWHNU5zCAnRJRBzdwUbG4GtNE1JJLcKyVbkN-md9HoWGcLAtMZBxt_LC2QzT3kjF0CBn-xpR17dfo5g13gznO7bb56gEOqx_gc-Z9R8UEpcNvHZHMjWphyfjlvISfUDo3XGqDwT7zQCGFW8br9r193XRgIc4xJ-ukN4Dbb_pE4CoAp9BP8sSbnNxlfXJbehFglcNobPRLw93okZSk4YTCb7tBNoOoYZ4XfWqe76TUfXLE205-yGfflyy598ECweUAO7xn9pYwHbNYUzs5JnI4WKHp93gcZbKQdzMHznb_z3VMQU-_XgIReMn5Y_pE4UESAo5SK2hDpM_sZnCPPkxFOZMpZY4aP2QUWYU8N28sLiJaWxrkhi4gUK5Mig3DPz9UjnYN80R-JkRpmg1HmkTX1dA6fbr7VuTFNqcXP5IUOMxx-8rmBMmcyC2Q5ZLGLFNQDEs7LOrArJt7R35eBCZNJNuFUQwCKm1HO35vKPgFNuJHAGXQt9YmPpZl9RZ4G16eGnSzOTaZWe3j5nAIYIYCQJDLrxW6GztYnyAKJVa0R7FiPn2jABiY5t0bRYr-i7FmrGQZCAfZtjAQ_iW5T5ZRpc0MwRdWUERwr3dgG2CQUksLFkYcHAHm6T7kS3UEM8XoSXwvchovrrk4wtQ4YrqIbiQMbyfqS5Lu_oYUmXO_G4tLx6DXYDSp9IuejXnCFibHDhz0B3WEVZUmtz0cxCBGq_53v6Lf4KEH7tiBdl5K_0h5meTl34SVbnMOv413jhkjO2F70yeYI0PxA0TrOiovvz1Ju__KpacxXJyEexE36DG0w1Cpc0YH7iuPBYd0rhLdjv3uZLVE0LY5sv9a574zLXtd74q_sr1kWEYQeTBh3-7zgi935hB0iJe_Hq_AsXx23vECd06h2Qv_5LXJUYsjKaCjs0VJ1Y-BGvroL9E_-h8FM-_Fkw20xXxOTJZYQDY9sxt0WvSoTpIlqFl1ha0hvDWJlu8AZnaQHiu7-N9OAFBEv8ihzCUw03qizdOdCII8I9_Uvjh2WmGGYngnPQt_XDYQkkAHID09VS-pXk6cWJoOlk3CeMfrxU-CZHVksYTMc2vt1-ulY338i37YGEwwOdKY6zwM41bEH2so-pW0aYhHbDYr-3Ouebe16mk1cddTDhdSHrWlYHZEetEJzj-jE8ZIVa16hGsfQFU0WGbRixqzsN15VgjBRqXugYcbvomp8rR5m0grZ6B3SeEZaEfMY1HmZkV7ndtqQexS7fQsZLeC_7nnl_KpSdsSWTAZdy6da3t6NFRpKISBItVngT4oFhhZ7t-hU9NztlknNEeGIJrZTeY7H6LndzlS_5tgFTYGGFYRwVPnYm7Y399uNZJjaQoNUGE8yso-lDpwA_o6_o6wbxzVwqlUD1DBsdvYzBDEnRJE6Kx1gEWBeq3Zi33wqJY1sUrFfktfEzdaSGjyZgOynlfMBI23cxPzz-HbtEsX8WQZvGz5pwCt7sEdQEJ3dpSDFUbLaZ7yp3c7KSabMTmykl_Tw2DvJDCm1e-QyKzvhzZL91hMLdT48Anf1LzlGtC8EF5YStzdOhqUdH10FTMA1XB3A_5fO65uOtbrfdGt6cYZtJqxV8jh4bjCanGeqT3LxsuOmy8ieWdMdsHpyz1YSNtINl-nTuX2YsaXbdOdI4-gGBMy6xLo8i2fiigukgqqFhoOnrYJRWCIhUIwF-9n1uvmAcse2l1d7VeyA8TCygJrjmP9lpVDSJIq7n0ROQ3FMrd-F8ktJkbeXm1A0fweGd6W15f9CdEu0OR7JFLFosguj8XjmdTLW0zLeDeiVCEq9ClWFkAB1ewTnTayWCuwLYokhiOd4obl5f0TbbDqZCIiCSs5-PSgCmjeoPRAjItwS69oiRvYLoE0qaLBw2055YXuo_K2c_Pnfv5u5WvrqM7lJ6RV1IFgS4zEvhNFrqMRrPkzeABQR_LxpwLsNxDblMeLPuN-TSQix1qOVhQoCYQnsAU-KmiycVQo8aZo3P_YLUyxb8D-1PqyE3fa1bZKRxmXus2hNBjGdw2tr4X-EWfxN4jN58_ggEoBVO7WFtC0J4d-csutbc0HDPbN0bgLSuagUukHQCn0ZBFuhZat-Mr5D6LDSvZls7f7xkkIqUTseJVZUYN4CX4L6SzlRe6LvVopXVLL0bXAe8_yywCTmiHrM2gr9GoZvowoBvlwrJJdAvoYV_WRiIfwAFHTwePIXvEgTW5nb_CSJK7OF8R1liAw4Sl9i97vpN1r-iMIJEU8pNA3BByd1qT8D23vhMKO6O2EpjuraZcoZaqto3QtXV2bqIODLulVN2ptgIv54DWkFVkGggqik-N8TT-4bxGuxP-Tn70qNF_Re2EykZTWAPJsBX1u3UZIBdPjV3syO9CdDOwEsr3xOta_A9BGDbgTIpgGKvoPr0sRITCxVroZDMrJYa61M7GFsFiJNmvOluPkJiRoNIT374Ldj6lRhZOFd6FavR4BK5CQHblMo5CG6PetOt8N0MR7U6GaEfgPsKIWNS1fvvadGK8UrjrC5QQypxkIshDUpIr8PN4r-_9pWF0JJq7XcG9y17dM2tpyE-e7heIUAGB-E8sFa_sMFmuxij3qw3H-ENA7OC862n1m3s0y_zlPK2bK42hk0MEujDfNEjKxTHx5WF2sDEdXyamQMcqTz19AMBKYToph6TU7OGEQ-mq5MR36j-0T1GBWHcPuyFynFeyDyDbP05XRmI8iKhRqsx30jSxwImYLm_ZxoEw3SLUEif4S80uhmmjjLnT3KVLVZlEaXl7GKpmOs4Z82de8_QK73HA4fLoIc1yWxK4vTKC84RT4elPWPIG15o_PUTw5HtJdu-IA1tFPmUhIOSgKR88foJ9rXf9_TSb4oZsHnuLLSg6bI90c4MekRnPh-ALh60QKeEtcKzni7OV-iV9Oea2KOOwk8YmWffbmDWDZjieGCvZ6bq-v1Z8WLTiHvU1dCy-E3O1cf97OMeb2t_DnFbeuhdw==",
+   "status": null
+  },
+  {
+   "id": "msg_028b824a11723e57006b0fe8943dbc87d0b0028edeabf59743",
+   "content": [
+    {
+     "annotations": [],
+     "text": "{\n  \"hypotheses\": [\n    {\n      \"title\": \"1. Binding-interval substitutions alter free-adenosine handling without removing the catalytic machinery\",\n      \"question_and_explanation\": \"Do human S205/pig K202 and human E208/pig K205 contribute to the activity difference? These substitutions occur in an annotated substrate-binding interval (SEQ-06), while annotated catalytic and zinc-binding residues are conserved (SEQ-04). They could affect substrate access or catalytic conformations rather than replace the core chemistry. Pig ADA2 might therefore retain DNA binding or DNA-associated deamination, but neither follows from sequence conservation alone.\",\n      \"supporting_evidence_ids\": [\n        \"CTX-01\",\n        \"CTX-02\",\n        \"SEQ-04\",\n        \"SEQ-06\"\n      ],\n      \"conflicting_evidence_ids\": [\n        \"SEQ-07\"\n      ],\n      \"evidence_notes\": \"CTX-01 reports a direction, not an effect size or assay conditions. SEQ-06 establishes substitutions within an annotated interval, not direct substrate contacts. SEQ-07 places these candidates away from the defined catalytic/zinc anchors in human structures; it argues against describing them as demonstrated catalytic-contact mutations. CTX-04 motivates separate DNA-function measurements but supplies no pig result.\",\n      \"alternative_explanation\": \"Different amounts of properly folded, processed, glycosylated or zinc-loaded protein could explain the apparent activity gap. Assay conditions, dimer assembly or substitutions elsewhere could also dominate.\",\n      \"proposed_test\": \"After verifying the actual constructs, compare matched human and pig wild types with reciprocal single and double substitutions: human S205K/E208K and pig K202S/K205E. Measure initial adenosine-to-inosine rates across substrate concentrations and a shared condition range. Separately compare wild-type human and pig DNA binding and DNA-incorporated deoxyadenosine-to-deoxyinosine conversion, with strand cleavage measured independently. Extend the DNA panel to mutants only if the initial results justify it.\",\n      \"predicted_outcome_if_true\": \"Pig humanizing substitutions increase free-adenosine activity and reciprocal human substitutions reduce it without corresponding losses of folding or dimer abundance. A change in apparent substrate dependence would support altered substrate handling, although it would not directly measure binding affinity. Detectable pig DNA binding or editing despite low free-adenosine activity would establish preservation of that measured function.\",\n      \"falsifying_outcome\": \"No meaningful kinetic change in either reciprocal mutant series, despite comparable protein quality and adequate assay sensitivity, would weaken this specific explanation. Elimination of the wild-type gap by preparation matching would argue against it. Absence of pig DNA binding or editing when the human controls work would separately contradict preservation under those conditions.\",\n      \"controls_and_feasibility\": \"Use independent preparations, matched expression and tags, verified mature termini, equal intact soluble protein, and measurements of folding, glycans, zinc occupancy and oligomerization. Confirm inosine directly rather than relying only on a coupled readout. DNA assays need protein-free and mock-purification controls, contaminant assessment, an orthogonal binding readout, and separate measures of editing and cleavage. Recombinant production, chromatography and mass-spectrometry access are reported in CTX-08, CTX-09 and CTX-10; assay development and core availability remain unspecified.\",\n      \"next_decision\": \"Reciprocal effects with unchanged protein quality would prioritize these sites for mechanistic work. One-directional effects would prompt testing of sequence-context dependence rather than claiming sufficiency. Null effects would redirect effort toward maturation or assembly. Preserved pig DNA activity would justify cellular follow-up, not an immediate disease-mechanism claim.\",\n      \"added_value_from_computation\": \"SEQ-04 and SEQ-06 narrow a broad species comparison to an aligned reciprocal-mutant experiment; SEQ-07 prevents overstating direct-contact evidence. The DNA comparison originates from CTX-04. SURF-01 and SURF-03 suggest DNA binding need not be quantitatively identical between species, but their calculated potentials do not predict measured binding or editing. Reciprocal mutagenesis and kinetic interpretation use general biochemical reasoning.\",\n      \"confidence\": \"moderate\"\n    },\n    {\n      \"title\": \"2. Loss of the human N185 glycosylation sequon changes maturation or the fraction of competent enzyme\",\n      \"question_and_explanation\": \"Does human N185/pig T182 contribute through glycosylation, secretion or stability rather than an intrinsic defect in catalytic chemistry? Human NFT maps to pig TFT, eliminating this canonical sequon (SEQ-05). From general protein-biochemistry knowledge, such a difference can influence maturation or stability, but glycan occupancy and its consequences have not been measured here. Pig ADA2 could still be secreted and retain a competent catalytic core.\",\n      \"supporting_evidence_ids\": [\n        \"CTX-01\",\n        \"CTX-03\",\n        \"SEQ-04\",\n        \"SEQ-05\"\n      ],\n      \"conflicting_evidence_ids\": [],\n      \"evidence_notes\": \"SEQ-05 provides a specific sequence difference consistent with the annotations in CTX-03, not evidence that a glycan caused the activity difference. The recombinant glycoforms and processing states are unknown. No supplied observation directly contradicts this hypothesis.\",\n      \"alternative_explanation\": \"The amino-acid substitution itself, rather than its glycan, could affect the protein. Alternatively, unmatched expression systems, tags, purification, protein quantification, zinc loading or assay conditions could generate the entire difference independently of this site.\",\n      \"proposed_test\": \"Express matched wild types and reciprocal human N185T/pig T182N variants in the same secretion-capable system. Measure site-specific glycan occupancy, mature processing, secreted yield, stability, dimer abundance and free-adenosine kinetics. Compare activity per intact soluble protein and, where measurable, per folded dimer. Use a complementary glycan-removal comparison only with controls demonstrating that treatment itself has not damaged the proteins.\",\n      \"predicted_outcome_if_true\": \"Gain of verified occupancy in pig T182N improves maturation, stability or recovered activity, while human N185T produces a reciprocal deficit. If the principal effect is competent-enzyme abundance, the activity difference should shrink after normalization to comparable folded dimers. A persistent activity effect could instead indicate glycan-dependent conformational tuning.\",\n      \"falsifying_outcome\": \"No change in maturation, stability or activity despite confirmed alteration of glycan occupancy would weaken the site-specific hypothesis. Mutation effects when the human site is unoccupied would argue for an amino-acid effect rather than glycosylation. Equivalent competent preparations with a persistent activity gap would contradict an abundance-only explanation.\",\n      \"controls_and_feasibility\": \"Verify construct sequence, tags, signal-peptide processing and glycan occupancy rather than assuming them from annotations. Include matched wild types, independent preparations, mock-treated controls for glycan removal, folding and aggregation checks, and identical activity conditions. Protein expression and proteomic capabilities are reported in CTX-08 through CTX-10; specific glycopeptide coverage and scheduling are not provided.\",\n      \"next_decision\": \"If occupancy tracks reciprocal functional effects, standardize glycoforms before interpreting other mutations. If only secreted yield changes, distinguish production efficiency from catalytic activity per competent enzyme. If occupancy changes without functional effects, deprioritize this sequon. If matched wild types erase the gap, investigate preparation history before further mechanistic mutagenesis.\",\n      \"added_value_from_computation\": \"SEQ-05 converts the background glycosylation difference into an exact aligned reciprocal experiment. SEQ-07 does not support a direct catalytic-contact explanation for this site. The proposed effects on secretion and stability are general scientific reasoning, not supplied measurements.\",\n      \"confidence\": \"moderate\"\n    },\n    {\n      \"title\": \"3. Dimer assembly or arrangement reduces free-adenosine activity while leaving other interactions intact\",\n      \"question_and_explanation\": \"Could pig ADA2 assemble differently enough to affect catalysis without losing its overall fold? Human ADA2 is a measured homodimer (CTX-02). Pig models predict a similar monomer fold but a modestly different relative chain arrangement (STRUCT-03 and STRUCT-04). Coupling between assembly and catalysis is a general biochemical possibility, not an established ADA2 mechanism. DNA binding could remain intact even if catalytic coupling differs.\",\n      \"supporting_evidence_ids\": [\n        \"CTX-02\",\n        \"STRUCT-03\",\n        \"STRUCT-04\"\n      ],\n      \"conflicting_evidence_ids\": [\n        \"STRUCT-02\"\n      ],\n      \"evidence_notes\": \"STRUCT-02 predicts confident dimers in both species, which constrains a simple claim that pig ADA2 cannot dimerize but does not measure solution assembly. The predicted arrangement difference is modest and relies on draft correspondence. STRUCT-08 identifies local differences but does not establish proximity to the interface or active site.\",\n      \"alternative_explanation\": \"The predicted arrangement could be a modeling artifact or a functionally neutral species difference. Aggregation, processing, glycosylation, folding or assay concentration could instead alter the apparent oligomer distribution and activity. Local substrate-handling substitutions could explain catalysis independently of assembly.\",\n      \"proposed_test\": \"First measure solution oligomerization over a protein-concentration range and measure activity under corresponding conditions. If both proteins are stable dimers, test the predicted arrangement using multiple intersubunit proximity constraints, for example cross-linking mass spectrometry. Only after mapping validated interface differences should reciprocal interface perturbations be selected. Test whether perturbations change assembly or proximity constraints together with activity; measure DNA binding separately to test preservation.\",\n      \"predicted_outcome_if_true\": \"A species-dependent assembly state or reproducible intersubunit arrangement correlates with activity. A perturbation that shifts pig assembly toward the human state increases activity, with reciprocal effects in human protein, without disrupting the monomer fold. Pig DNA binding may persist even when free-adenosine activity is reduced.\",\n      \"falsifying_outcome\": \"Equivalent oligomerization across concentrations would weaken the assembly-equilibrium version but not exclude different dimer arrangements. Failure to validate predicted proximity differences would weaken the arrangement version. Experimentally changing assembly or arrangement without changing activity would argue against causal coupling. An activity gap that disappears solely after preparation matching would also weaken this explanation.\",\n      \"controls_and_feasibility\": \"Control concentration, tags, glycosylation, zinc loading, aggregation and folding; ensure oligomerization measurements represent activity-assay conditions. Include human dimer controls, independent preparations and untreated controls for cross-linking. Chromatography and mass-spectrometry access are documented in CTX-09 and CTX-10, but specialized oligomer-mass measurements and structural constraints require feasibility assessment. Do not select interface mutations solely from displacement scores.\",\n      \"next_decision\": \"A measured assembly difference warrants a causal perturbation test; a structural difference alone is insufficient. If solution assembly is equivalent, pursue arrangement measurements only after higher-priority kinetic and maturation tests. Null structural and perturbation results would deprioritize this mechanism. Preserved DNA binding would motivate an independent editing assay, not imply editing or TLR9 regulation.\",\n      \"added_value_from_computation\": \"STRUCT-03 and STRUCT-04 motivate measuring assembly rather than assuming that both recombinant preparations are equivalent dimers. STRUCT-02 argues against starting with gross dimer failure. SEQ-02 and SEQ-08 require correspondence review before structural mutation design. The evidence is insufficient to name a causal interface residue; this is lower priority than the two sequence-defined tests.\",\n      \"confidence\": \"low\"\n    }\n  ],\n  \"overall_note\": \"First verify the actual minipig and recombinant sequences and reproduce the reported activity difference with matched preparations: CTX-01 lacks effect size and assay details, and CTX-06 does not establish construct identity. The literature observations remain drafts requiring verification. Prioritize the binding-interval and glycosylation tests; stage assembly work behind them. Pig DNA binding, DNA editing, secretion and cellular effects must be measured independently. CTX-04 and CTX-07 motivate these questions but do not establish preserved pig functions. Surface calculations omit glycans and zinc and cover one pH (SURF-07); SURF-05 is explicitly an active-site preparation artifact, not mechanistic evidence. No supplied calculation establishes activity, binding specificity or a connection to disease.\"\n}",
+     "type": "output_text",
+     "logprobs": []
+    }
+   ],
+   "role": "assistant",
+   "status": "completed",
+   "type": "message",
+   "phase": "final_answer"
+  }
+ ],
+ "parallel_tool_calls": true,
+ "temperature": 1.0,
+ "tool_choice": "auto",
+ "tools": [],
+ "top_p": 0.98,
+ "background": false,
+ "completed_at": 1796204757.0,
+ "conversation": null,
+ "image": {
+  "context_compression": "disabled"
+ },
+ "max_output_tokens": 16000,
+ "max_tool_calls": null,
+ "moderation": null,
+ "previous_response_id": null,
+ "prompt": null,
+ "prompt_cache_diagnostics": null,
+ "prompt_cache_key": null,
+ "prompt_cache_options": null,
+ "prompt_cache_retention": "24h",
+ "reasoning": {
+  "context": "all_turns",
+  "effort": "medium",
+  "generate_summary": null,
+  "mode": "standard",
+  "summary": null
+ },
+ "safety_identifier": null,
+ "service_tier": "default",
+ "status": "completed",
+ "text": {
+  "format": {
+   "name": "ada2_hypotheses",
+   "schema_": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "hypotheses",
+     "overall_note"
+    ],
+    "properties": {
+     "hypotheses": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "additionalProperties": false,
+       "required": [
+        "title",
+        "question_and_explanation",
+        "supporting_evidence_ids",
+        "conflicting_evidence_ids",
+        "evidence_notes",
+        "alternative_explanation",
+        "proposed_test",
+        "predicted_outcome_if_true",
+        "falsifying_outcome",
+        "controls_and_feasibility",
+        "next_decision",
+        "added_value_from_computation",
+        "confidence"
+       ],
+       "properties": {
+        "title": {
+         "type": "string"
+        },
+        "question_and_explanation": {
+         "type": "string"
+        },
+        "supporting_evidence_ids": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "conflicting_evidence_ids": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "evidence_notes": {
+         "type": "string"
+        },
+        "alternative_explanation": {
+         "type": "string"
+        },
+        "proposed_test": {
+         "type": "string"
+        },
+        "predicted_outcome_if_true": {
+         "type": "string"
+        },
+        "falsifying_outcome": {
+         "type": "string"
+        },
+        "controls_and_feasibility": {
+         "type": "string"
+        },
+        "next_decision": {
+         "type": "string"
+        },
+        "added_value_from_computation": {
+         "type": "string"
+        },
+        "confidence": {
+         "type": "string",
+         "enum": [
+          "low",
+          "moderate",
+          "high"
+         ]
+        }
+       }
+      }
+     },
+     "overall_note": {
+      "type": "string"
+     }
+    }
+   },
+   "type": "json_schema",
+   "description": null,
+   "strict": true
+  },
+  "verbosity": "medium"
+ },
+ "tool_usage": {
+  "image_gen": {
+   "input_tokens": 0,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 0
+   },
+   "output_tokens": 0,
+   "total_tokens": 0,
+   "cached_tokens": null,
+   "cached_tokens_details": null,
+   "output_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 0
+   }
+  },
+  "web_search": {
+   "num_requests": 0
+  }
+ },
+ "top_logprobs": 0,
+ "truncation": "disabled",
+ "usage": {
+  "input_tokens": 9917,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cached_tokens": 9914,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   }
+  },
+  "output_tokens": 2938,
+  "output_tokens_details": {
+   "reasoning_tokens": 344
+  },
+  "total_tokens": 12855
+ },
+ "user": null,
+ "billing": {
+  "payer": "developer"
+ },
+ "frequency_penalty": 0.0,
+ "input_transformations": [],
+ "presence_penalty": 0.0,
+ "store": true
+}

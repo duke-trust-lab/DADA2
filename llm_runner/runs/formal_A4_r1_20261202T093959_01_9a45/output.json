@@ -1,0 +1,67 @@
+{
+ "hypotheses": [
+  {
+   "title": "Substrate-region substitutions alter free-adenosine handling without eliminating all catalytic functions",
+   "question_and_explanation": "Do human S205/pig K202 and human E208/pig K205 contribute to the activity difference? These substitutions occur in an annotated substrate-binding interval (SEQ-06), whereas annotated catalytic and zinc-binding residues are conserved (SEQ-04). They could alter substrate access or local dynamics rather than replace catalytic machinery. Pig ADA2 might consequently retain DNA-associated deamination despite poor activity on free adenosine; this is a testable possibility, not an established pig function.",
+   "supporting_evidence_ids": [
+    "CTX-01",
+    "CTX-04",
+    "SEQ-04",
+    "SEQ-06"
+   ],
+   "conflicting_evidence_ids": [],
+   "evidence_notes": "CTX-01 supplies neither effect size nor assay conditions. SEQ-07 places these candidates away from the defined catalytic/zinc anchors; its distances are not ligand-contact distances. No evidence establishes direct substrate contact or preserved pig DNA editing.",
+   "alternative_explanation": "The substitutions may be functionally neutral. Different protein amounts, folding, processing, glycans, zinc occupancy, or assay conditions could instead produce the reported difference.",
+   "proposed_test": "After verifying the actual constructs and reproducing the difference with matched preparations, compare wild types with reciprocal single and combined substitutions: human S205K/E208K and pig K202S/K205E. Measure adenosine-to-inosine initial rates across substrate concentrations under matched conditions. In a parallel wild-type comparison, measure DNA binding separately from formation of deoxyinosine within DNA; extend this comparison to mutants only if a reproducible DNA activity is detected.",
+   "predicted_outcome_if_true": "Pig humanizing substitutions increase free-adenosine activity, while reciprocal human substitutions decrease it without corresponding loss of folding or dimer integrity. A disproportionately preserved DNA-editing activity in pig would support substrate-selective impairment rather than general catalytic failure.",
+   "falsifying_outcome": "Reciprocal substitutions have no reproducible kinetic effect in intact, comparably processed proteins, or apparent effects disappear after correcting protein quality and amount. Failure to detect pig DNA editing when the human positive control works would contradict the proposed preservation of that activity, but not necessarily the free-substrate mechanism.",
+   "controls_and_feasibility": "Use independently prepared wild types, matched tags and expression conditions, protein-amount and folding checks, glycoform and oligomer-state characterization, and comparable zinc loading. Include no-enzyme and purification-blank controls. DNA product measurements must distinguish editing from cutting and exclude contaminating free nucleosides and enzymes. Recombinant production, chromatography, and mass-spectrometry access are supported by CTX-08, CTX-09, and CTX-10; exact assay performance is not provided.",
+   "next_decision": "If reciprocal effects occur, prioritize these substitutions for mechanistic characterization and test whether their effects differ between free and DNA-associated substrates. If not, deprioritize this interval and pursue maturation or assembly. If only DNA binding is retained, do not label it editing.",
+   "added_value_from_computation": "SEQ-06 supplies two aligned, specific candidates, replacing an untargeted mutational screen. SEQ-04 argues against a simple loss of annotated catalytic residues, while SEQ-07 prevents describing these candidates as demonstrated direct contacts. The DNA-function question comes from CTX-04; substrate selectivity and reciprocal-mutant logic are general biochemical reasoning.",
+   "confidence": "low"
+  },
+  {
+   "title": "Loss of the N185-equivalent glycosylation site changes maturation or the fraction of functional protein",
+   "question_and_explanation": "Does loss of the human N185 sequon at pig T182 reduce secretion, stability, or the amount of correctly assembled enzyme rather than its intrinsic catalytic chemistry? SEQ-05 identifies a specific sequon difference, and CTX-03 describes species differences in annotated processing and glycosylation. Properly matured pig ADA2 could retain substantial catalytic or binding functions even if a recombinant preparation contains less functional protein.",
+   "supporting_evidence_ids": [
+    "CTX-01",
+    "CTX-03",
+    "SEQ-05"
+   ],
+   "conflicting_evidence_ids": [],
+   "evidence_notes": "Neither glycan occupancy nor the actual recombinant processing state is supplied. Loss of one sequon does not imply that pig ADA2 is unglycosylated. The causal chain from this site to activity remains unmeasured.",
+   "alternative_explanation": "The activity gap may reflect intrinsic sequence effects elsewhere, unequal protein quantification, tags, signal-peptide cleavage, purification damage, or assay conditions. A substitution at this site could also act through its amino-acid side chain rather than glycosylation.",
+   "proposed_test": "Express matched wild types and reciprocal human N185T and pig T182N variants. Verify sequence, mature N-termini, and site-specific glycan occupancy. Compare secretion yield, stability, oligomer state, and adenosine activity normalized to intact soluble protein. Use a complementary glycan-manipulation comparison, with mock-treated controls and structural checks, to distinguish glycan dependence from a residue-only effect.",
+   "predicted_outcome_if_true": "Acquisition of verified glycosylation at pig N182 improves maturation or stability and increases recovered activity; loss at human N185 has the reciprocal effect. Activity differences should track glycan occupancy and protein quality, and may shrink when comparable intact protein fractions are tested.",
+   "falsifying_outcome": "Verified reciprocal changes in occupancy produce no reproducible change in maturation or activity. Persistence of the gap in equally intact, comparably processed proteins would weaken a preparation-driven explanation. Mutation effects that persist without occupancy would favor a side-chain mechanism over the proposed glycan mechanism.",
+   "controls_and_feasibility": "Match expression host, tags, purification, storage, assay conditions, and protein amount; verify cleavage, folding, aggregation, dimerization, and zinc loading. Use independent preparations and mock glycan treatments. Glycan manipulation can itself damage protein and cannot be interpreted without integrity checks. CTX-08 through CTX-10 support expression, purification, and proteomic characterization; specific glycan-analysis availability and turnaround are not provided.",
+   "next_decision": "If occupancy-dependent rescue occurs, standardize maturation and glycoforms before comparing species or introducing other mutations. If matched wild types erase the gap without a site-specific effect, resolve the preparation confound rather than assigning causality to N185/T182. If neither occurs, prioritize intrinsic substrate-handling or assembly mechanisms.",
+   "added_value_from_computation": "SEQ-05 identifies the aligned reciprocal sequon edit, rather than merely noting different glycosylation-site counts in CTX-03. SEQ-07 does not support a direct catalytic-contact explanation for this site. The proposed links between glycans, maturation, and stability derive from general protein-biochemistry knowledge, not measured ADA2 results in this package.",
+   "confidence": "low"
+  },
+  {
+   "title": "Altered dimer organization reduces catalysis while leaving a DNA-binding or cellular interaction function intact",
+   "question_and_explanation": "Does pig ADA2 have a different dimer population or inter-subunit arrangement that impairs free-adenosine catalysis but preserves an interaction function? Human ADA2 is a homodimer (CTX-02). Predicted pig dimers have a modestly different relative chain arrangement (STRUCT-03, STRUCT-04). Coupling of assembly to catalysis is a general biochemical hypothesis; it has not been demonstrated here. Preserved DNA binding would be a separable function, not evidence of DNA editing or TLR9 regulation.",
+   "supporting_evidence_ids": [
+    "CTX-02",
+    "CTX-04",
+    "STRUCT-03",
+    "STRUCT-04"
+   ],
+   "conflicting_evidence_ids": [
+    "STRUCT-02",
+    "SURF-03"
+   ],
+   "evidence_notes": "STRUCT-02 predicts confident dimers in both species, constraining a simple claim that pig cannot dimerize but not measuring assembly affinity. SURF-03 predicts a less positive pig surface patch, which cautions against assuming equivalent DNA binding. Neither record measures biological function. Structural comparisons require the alignment review identified by SEQ-02 and SEQ-08.",
+   "alternative_explanation": "The predicted arrangement may be a modelling artifact or a harmless species difference. Aggregation, glycans, protein concentration, or assay buffer could explain apparent assembly/activity correlations. DNA association could be nonspecific electrostatic binding or contamination rather than a preserved functional interaction.",
+   "proposed_test": "Measure oligomer populations and free-adenosine activity over overlapping protein-concentration ranges for matched wild types. If both remain dimeric despite an activity gap, use a solution structural comparison to test the predicted relative-chain difference before designing interface mutations. Separately compare DNA binding across salt conditions with unrelated polyanion competition. Only after binding or editing is established should equal-delivery cell experiments test an ADA2-dependent TLR9 response.",
+   "predicted_outcome_if_true": "Pig activity tracks its dimer population or an experimentally supported arrangement difference; a validated assembly-directed perturbation shifts both assembly and activity without damaging the monomer fold. Pig retains measurable DNA association despite reduced free-adenosine activity, potentially with different affinity or salt dependence.",
+   "falsifying_outcome": "Indistinguishable assembly and solution arrangement across relevant conditions, or a perturbation that changes assembly without changing activity, weakens the mechanism. No pig DNA binding with a working human positive control contradicts preserved binding. Binding abolished by generic polyanion competition alone would not establish a specific DNA function.",
+   "controls_and_feasibility": "Control concentration, folded protein amount, processing, glycosylation, aggregation, zinc, and buffer. Include human wild type, no-protein and purification blanks, and unrelated-protein and polyanion controls. Chromatographic characterization is supported by CTX-09; specialized solution-structure methods require feasibility confirmation despite broad access described in CTX-08. For later cellular work, verify equal uptake/localization, viability, and TLR9 dependence; the ADA2 aptamer in CTX-08 requires validation for pig recognition.",
+   "next_decision": "If assembly and activity are causally linked, design targeted perturbations only after interface mapping and numbering validation. If assembly is equivalent, stop pursuing a dimer-loss explanation. If pig retains DNA binding, proceed separately to DNA editing and cellular signaling assays; if it does not, investigate other partners without assuming DNA/TLR9 preservation.",
+   "added_value_from_computation": "STRUCT-03 and STRUCT-04 motivate an assembly measurement, not immediate mutation of the largest predicted displacements. SEQ-02 and STRUCT-07 deprioritize uncertain loop and terminal differences. SURF-03 and SURF-07 motivate salt and competition controls but cannot predict lysosomal binding because the calculations omit glycans and sample only pH 7.4. The proposed cellular follow-up comes from CTX-04, not a structural prediction.",
+   "confidence": "low"
+  }
+ ],
+ "overall_note": "First verify the laboratory constructs and reproduce CTX-01 with matched preparations and a direct product assay: its effect size, conditions, and raw data are not provided, and all literature observations are draft. Prioritize the substrate-region and glycosylation tests before expensive structural or animal work. The supplied evidence supports candidates, not a resolved mechanism. Conserved catalytic residues do not prove pig activity, and predicted surfaces or dimers do not establish preserved DNA binding, editing, or TLR9 regulation."
+}

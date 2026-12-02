@@ -1,0 +1,68 @@
+{
+ "hypotheses": [
+  {
+   "title": "1. Preparation or assay differences reduce the amount of functional pig ADA2",
+   "question_and_explanation": "Does the reported activity gap reflect unequal amounts of correctly processed, folded, assembled or zinc-loaded protein rather than intrinsically different catalysis? CTX-01 does not provide assay conditions or an effect size. Under this hypothesis, pig ADA2 could retain adenosine deamination and potentially other functions when compared in a matched functional state.",
+   "supporting_evidence_ids": [
+    "CTX-01",
+    "CTX-02",
+    "CTX-03",
+    "CTX-06",
+    "SEQ-04"
+   ],
+   "conflicting_evidence_ids": [],
+   "evidence_notes": "Construct identity, preparation and assay conditions are unknown. Conservation of annotated catalytic and zinc-binding residues in SEQ-04 makes this explanation worth testing but does not demonstrate normal pig activity or zinc occupancy.",
+   "alternative_explanation": "An intrinsic sequence difference changes substrate handling even when protein quality, amount and assay conditions are matched.",
+   "proposed_test": "First verify the actual constructs, then compare independently prepared human and pig ADA2 produced in a matched expression and purification workflow. Quantify mature protein amount, processing, glycosylation, folding, assembly and zinc occupancy, and measure adenosine-to-inosine conversion across substrate concentrations and a shared condition range. Where a preparation defect is found, test whether correcting it restores activity.",
+   "predicted_outcome_if_true": "The activity gap substantially shrinks after matching protein quality and conditions, or activity tracks the abundance of properly assembled, processed protein rather than species identity.",
+   "falsifying_outcome": "A reproducible gap persists across independent preparations with comparable protein amount, folding, processing, assembly and zinc occupancy under shared assay conditions. This would weaken a preparation-only explanation.",
+   "controls_and_feasibility": "Use human ADA2 as the positive reference, no-enzyme and purification-mock controls, product standards, independent preparations and an orthogonal product readout. Characterize glycans rather than assuming a shared host produces identical glycoforms. Recombinant production, chromatography and purine analysis are supported by CTX-08, CTX-09 and CTX-10; specific assay availability and core turnaround require confirmation.",
+   "next_decision": "If matching or correcting preparations closes the gap, standardize the workflow before interpreting species biology. If it does not, prioritize reciprocal sequence substitutions. If protein quality cannot be matched, defer mechanistic attribution.",
+   "added_value_from_computation": "SEQ-04 argues against a simple loss of the annotated catalytic or zinc-binding residues and increases the priority of preparation controls. Construct and processing concerns already follow from CTX-01, CTX-03 and CTX-06. The possibility that folding or metal occupancy changes apparent specific activity is general biochemical reasoning, not a measured result here.",
+   "confidence": "moderate"
+  },
+  {
+   "title": "2. Substitutions in the annotated substrate-binding interval alter free-adenosine handling while DNA-associated functions remain possible",
+   "question_and_explanation": "Do human S205/pig K202 and human E208/pig K205 alter the local environment or dynamics used to process free adenosine? SEQ-06 identifies these substitutions within a substrate-binding interval despite conservation of the annotated catalytic core. Pig ADA2 might retain DNA binding, and possibly DNA deoxyadenosine editing, even if free-adenosine turnover is reduced; neither preservation is established.",
+   "supporting_evidence_ids": [
+    "CTX-01",
+    "CTX-04",
+    "SEQ-04",
+    "SEQ-06",
+    "SEQ-07"
+   ],
+   "conflicting_evidence_ids": [],
+   "evidence_notes": "The interval annotation does not establish direct ligand contact. SEQ-07 places these candidates outside 5 \u00c5 of the defined catalytic/zinc anchors in human structures; these are not ligand distances. No supplied record measures pig DNA binding or editing.",
+   "alternative_explanation": "The substitutions are functionally neutral, and the activity difference instead reflects glycosylation, assembly, protein quality or other sequence changes. Apparent DNA association could be nonspecific electrostatic binding, and apparent editing could arise from contaminants.",
+   "proposed_test": "Compare wild types with reciprocal single and paired substitutions: human S205K/E208K and pig K202S/K205E. Measure free-adenosine substrate dependence with matched protein quality. In parallel, measure wild-type DNA binding separately from chemical conversion of DNA-incorporated deoxyadenosine to deoxyinosine; extend these measurements to informative mutants. Establish DNA-associated product identity independently of free-nucleoside contamination.",
+   "predicted_outcome_if_true": "Pig humanizing substitutions increase free-adenosine activity and reciprocal human substitutions decrease it without corresponding folding or assembly defects. Preservation of DNA binding or editing despite the free-substrate gap would support separable functions; binding alone would support only preserved binding.",
+   "falsifying_outcome": "Reciprocal substitutions leave free-adenosine kinetics unchanged in well-characterized preparations, weakening this specific residue explanation. Failure to detect pig DNA binding or editing under conditions that detect the human activity would weaken preservation of that respective function.",
+   "controls_and_feasibility": "Include wild types, single and paired mutants, equal mature protein amounts, folding/assembly and glycosylation checks, and no-enzyme and purification-mock controls. For DNA studies, include competition and ionic-condition controls for nonspecific association, substrate-purity checks and independent product identification. Do not infer DNA cutting from binding or editing. CTX-08 through CTX-10 support protein, nucleic-acid and analytical work, although assay development may be needed.",
+   "next_decision": "If reciprocal effects occur without quality changes, prioritize this interval for mechanistic study. If effects track misfolding, treat them as stability effects rather than substrate-specific chemistry. If pig DNA function is retained, pursue cellular localization and DNA-response experiments separately; if absent, do not invoke it to explain the pig disease phenotype.",
+   "added_value_from_computation": "SEQ-06 supplies aligned, specific substitutions for a small reciprocal-mutant panel. SEQ-07 prevents presenting them as established direct catalytic contacts. The DNA-function question comes from CTX-04 alone; selective preservation in pig is a hypothesis based on general reasoning, not computational evidence. Apparent kinetic substrate dependence would not by itself measure binding affinity.",
+   "confidence": "low"
+  },
+  {
+   "title": "3. Loss of the N185-equivalent glycosylation sequon changes pig ADA2 maturation or stability",
+   "question_and_explanation": "Does the human N185/pig T182 difference lower functional pig ADA2 yield or stability through loss of a local glycan? SEQ-05 shows human NFT mapping to pig TFT, removing that canonical sequon. The proposed glycan effect could alter secretion, folding or assembly rather than catalytic chemistry, leaving the catalytic potential and possibly DNA binding of correctly folded pig protein intact.",
+   "supporting_evidence_ids": [
+    "CTX-01",
+    "CTX-03",
+    "SEQ-04",
+    "SEQ-05",
+    "SEQ-07"
+   ],
+   "conflicting_evidence_ids": [],
+   "evidence_notes": "The sequon difference is computationally supported, but occupancy in the laboratory preparations is not provided. CTX-03 annotates other pig glycosylation sites, so this is not a claim that pig ADA2 is unglycosylated. SEQ-07 does not place the candidate near the defined catalytic/zinc anchors.",
+   "alternative_explanation": "The missing glycan has no relevant effect, the recombinant human site is unoccupied, or any mutation effect comes from the amino-acid side chain rather than glycosylation. Other host-dependent glycans or preparation differences could explain the activity gap.",
+   "proposed_test": "Measure site-specific glycan occupancy in the actual wild-type preparations, then compare human N185T and pig T182N with their wild types in a matched expression system. Confirm whether the restored pig sequon is occupied. Relate secretion yield, processing, stability, assembly and free-adenosine activity per mature protein amount to occupancy. Add a controlled glycosylation perturbation with matched handling to help distinguish a glycan-mediated effect from a side-chain effect.",
+   "predicted_outcome_if_true": "Human site loss reduces functional yield, stability or activity, while occupied pig site restoration improves the corresponding property. Effects should track glycan occupancy; a maturation mechanism may change functional yield more than catalytic activity of the properly folded fraction.",
+   "falsifying_outcome": "The human site is unoccupied in the preparations showing the original gap, or confirmed reciprocal occupancy changes leave maturation, stability and activity unchanged. Mutation effects that persist independently of occupancy would weaken the glycan-specific interpretation.",
+   "controls_and_feasibility": "Use wild types, reciprocal mutants, matched tags and host, independent preparations, mock-treated glycan-perturbation controls, mature protein normalization and folding/assembly checks. Global glycan removal can itself disrupt protein integrity and is not a site-specific proof. Expression and proteomic capabilities are described in CTX-08 and CTX-10; site-specific glycan analysis and service access must be confirmed.",
+   "next_decision": "If occupancy-dependent rescue occurs, optimize and standardize glycoforms before broader mutagenesis, then assess whether DNA binding is retained in quality-matched proteins. If only side-chain-dependent effects occur, pursue a local structural explanation. If neither occurs, deprioritize this site.",
+   "added_value_from_computation": "SEQ-05 converts the background glycosylation difference into an aligned reciprocal-sequon experiment. SEQ-07 favors testing maturation or indirect effects rather than assuming direct catalytic contact. Glycan effects on secretion and stability are general biological reasoning; no such effect has been measured in the supplied records.",
+   "confidence": "low"
+  }
+ ],
+ "overall_note": "Start with construct verification and matched wild-type preparations, then use the two targeted reciprocal-mutant panels. The reported activity difference lacks an effect size and assay details, and the literature observations remain draft reports requiring verification. Preserved pig DNA binding, DNA editing or downstream lysosomal/TLR9 effects are not established; each requires its own measurement. No supplied evidence justifies selecting a specific dimer-interface mutation or inferring disease mechanism from sequence conservation alone."
+}

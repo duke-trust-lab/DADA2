@@ -3,7 +3,7 @@
 Project: ADA2 human vs pig comparison. Status as of the Oct 20, 2026 team meeting.
 Track: molecular arrangements (AlphaFold 3 structure prediction).
 
-Project-wide decisions, open questions and handoff items are in [`../NOTES.md`](../NOTES.md).
+Project-wide documentation is in the top-level [README](../README.md) and in the technical guide in `../docs/`.
 
 All structural results here are predictions. Confidence scores describe how reliable a prediction is. They do not measure binding, catalytic activity, or the effect of a mutation.
 
@@ -18,7 +18,7 @@ Matched human and pig ADA2 dimer predictions were set up, run on AlphaFold Serve
 3. Chose the modeled segments (a proposal, not specified by the project): each species with its own UniProt signal peptide removed. Human 30–511 (482 aa), pig 25–510 (486 aa). Two copies of each, with one Zn2+ per chain.
 4. Prepared AlphaFold Server job files in `af3_inputs/` and ran 12 jobs. Each job gives 5 models, so there are 60 models in total.
 5. Built a notebook (`AF3_results_comparison.ipynb`) that loads the downloads, tabulates the scores, compares each prediction with 3LGD, measures seed-to-seed variation, and compares human vs pig. Results are saved in `af3_results/`.
-6. Collected the open decisions and questions for Dr. Bent in `../NOTES.md`.
+6. Listed the open decisions and questions for Dr. Bent (section 6).
 
 ### Jobs run
 
@@ -92,10 +92,10 @@ No model has a clash. Within each job the five models give nearly the same ipTM 
 
 ## 6. Open items and next steps
 
-Questions for Dr. Bent are in `../NOTES.md`: segments, zinc, glycans, templates, DNA scope, lab construct and assay details.
+Questions for Dr. Bent: which segments to model, whether to include zinc, whether to model glycans, which template setting is the reported baseline, whether DNA is in scope, and the lab's actual construct sequences and assay conditions.
 
-1. Fill in the earlier AlphaFold run details (marked [CONFIRM] in `../NOTES.md`).
-2. Confirm the numbers with Yang and replace the draft position map with his alignment.
+1. Fill in the earlier AlphaFold run details: which analyses were run earlier, and on which platform. The earlier inputs and outputs are not in the shared folder.
+2. Recheck the structure comparisons against the sequence track's correspondence table (`../sequence_analysis/evidence/tables/Human_Pig_Residue_Correspondence.csv`). It differs from the draft position map at human positions 151 to 155 and 509 to 510, and position 156 is uncertain.
 3. Check pLDDT and PAE in residues 151–160, 281 and 347.
 4. Share the structures with Sienna (`shared_models/`), agreeing on segments and chain names.
 5. Hold the full-length control and any DNA run until Dr. Bent decides.

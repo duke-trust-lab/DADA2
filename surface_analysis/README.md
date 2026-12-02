@@ -3,8 +3,6 @@
 Project: ADA2 human vs pig comparison. Status as of the Nov 11, 2026 push.
 Track: surface electrostatics (PDB2PQR + APBS). Owner: Sienna (GitHub: sienna-wangxy).
 
-Project-wide decisions, open questions and handoff items are in [`../NOTES.md`](../NOTES.md).
-
 All results here are calculations. A positive surface potential is a possible interaction clue only. It does not measure DNA or GAG binding, specificity, or catalytic activity.
 
 ## 1. Summary

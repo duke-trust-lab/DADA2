@@ -1,4 +1,4 @@
-# Hypotheses from the formal runs (A0, A2 and A3)
+# Hypotheses from the formal runs (A0 to A4)
 
 Written for: the medical and lab team reviewing the model's hypotheses.
 
@@ -92,3 +92,12 @@ Each run folder (for example `formal_A3_r1_20261117T005705_01_d0a9/`) holds:
 ## A2 (surface evidence) added 2026-11-20
 
 A2 was run 3 times (`formal_A2_r1_...`, `r2`, `r3`) with the same frozen v1.0 prompt and settings. It returned 2, 3 and 3 hypotheses, with no cited ID the model was not given. Preparation differences and altered substrate preference with DNA activity kept appeared in all three, as in A0 and A3. A fifth idea appeared only here: pig has a less positive surface than human around human Arg395 (aligned pig Trp392), which may change DNA or polyanion binding independently of free-adenosine catalysis. It appeared as a separate hypothesis in r2 and r3 (confidence low) and as a test arm in r1. Proposed test: reciprocal human R395W and pig W392R substitutions with DNA binding, DNA editing and free-adenosine activity measured separately. The surface records (SURF-01 to SURF-07) are draft, and the Arg395 region was chosen after inspecting the data.
+
+## A1 (sequence evidence) and A4 (all evidence) added 2026-12-02
+
+A1 and A4 were run 3 times each with the same frozen v1.0 prompt and settings: 15 formal runs and 41 hypotheses in total, with no cited ID that the model was not given.
+
+- **A1 (sequence):** all three repeats proposed preparation or assay differences, substitutions in the substrate-binding interval (human S205K and E208K, pig K202 and K205), and loss of the N185 glycosylation sequon (pig T182). The substrate-binding hypothesis also said DNA-related function might be preserved.
+- **A4 (all evidence):** all three repeats proposed the binding-interval substitutions and the N185 sequon loss, and two proposed a different dimer arrangement (citing STRUCT-03 and STRUCT-04). A4 did not propose the residues 281 and 347 hypothesis or the Arg395 surface-charge hypothesis; SURF-03 was cited only as conflicting evidence. Repeat 2 returned two hypotheses; the others three.
+- **Confidence:** "moderate" appeared on one hypothesis in A1 repeat 3 and two in A4 repeat 3. All other labels are "low".
+- **Caveats:** the sequence records are computationally checked but not yet reviewed by a second team member, and the A1 package was built after the A0 and A3 outputs existed.
