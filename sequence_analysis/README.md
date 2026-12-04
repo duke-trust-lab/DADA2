@@ -23,17 +23,20 @@ The draft sequence summary used 506 pairs and 355 identities; this analysis uses
 
 The supplied mature human/pig shared models passed 1,936 chain-residue identity checks against the reference sequences. For these files, full-length UniProt position is model label_seq_id +29 (human) or +24 (pig). Experimental PDB author numbers require the separate SIFTS map. These checks do not independently validate unseen PQR files or APBS results. Priority residues around human 281/347 and surface-track regions are listed in `integration/team_priority_residues.csv`.
 
-## Runner status and next action
+## Run and integrate
 
-A1 can now be built without a sequence placeholder. A4 includes the identical A1 text, but still contains the surface placeholder at this reviewed revision. A0/A3 shared context, prompt, configuration, structure evidence and archived outputs are unchanged. Their six saved input hashes reproduce exactly. No paid API calls are made by the validation script.
-
-Run from the repository root:
+See [AGENT_RUNBOOK.md](AGENT_RUNBOOK.md) for installation, a noninteractive full rerun, input/output contracts, failures and interpretation limits.
 
 ```sh
+# Validate saved artifacts (standard Python; no scientific recomputation)
 python3 sequence_analysis/verify_integration.py
-python3 llm_runner/runner/llm_runner.py dry-run
+
+# Recompute after installing sequence_analysis/requirements.txt
+python sequence_analysis/run_analysis.py --output /tmp/ada2-sequence-run-001
 ```
 
-Pranshul and the team should resolve draft-map sensitivity and freeze A2 before A4 formal execution. Do not silently revise old A3 inputs; version changed evidence and preserve run lineage. The existing A0/A3 runs preceded this handoff, and their outputs were available during integration; this timing must remain visible in study reporting.
+The CLI reuses the checked notebook's scientific cells. It does not overwrite the notebook, archived evidence or frozen LLM inputs. See `run_status.json` and `execution.log` in the new run directory for the actual outcome. The notebook remains available for a guided Colab presentation.
 
-Lab equipment is already represented in frozen CTX-09–CTX-11. Resource-review notes stay outside A1 so common background does not differ across conditions. The existing hypothesis ledger is a traceability index, not a completed biological or claim-level review. New sequence claims should be checked using the review template.
+At the December 4 review, PR #2 is merged and the repository contains 15 completed formal runs: three each for A0–A4 (41 hypotheses total). A1/A4 were run on December 2. Earlier statements about a missing sequence or surface package describe the November 18 integration snapshot, not the current repository. Run-log presence does not establish hypothesis accuracy or biological validation.
+
+The seven draft-map discrepancies remain documented for sensitivity review; this delivery does not recalculate Pranshul's structural metrics. Preserve old run lineage if any evidence is revised. The existing hypothesis ledger is a traceability snapshot, not a completed claim-level review. Source-check new sequence claims with the supplied template before medical evaluation.
