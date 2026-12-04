@@ -11,12 +11,19 @@
 #
 # If your labels are different, change the four file names below.
 
+from pathlib import Path
+
 import pandas as pd
 
-human_0M = pd.read_csv("human_0M_residues.csv")
-human_150 = pd.read_csv("human_150_residues.csv")
-pig_0M = pd.read_csv("pig_0M_residues.csv")
-pig_150 = pd.read_csv("pig_150_residues.csv")
+# Read from and write to surface_analysis/results/, whatever folder you run
+# this from. (It used to read from the current folder, so it only worked if
+# you happened to be standing inside results/.)
+RESULTS = Path(__file__).resolve().parent.parent / "results"
+
+human_0M = pd.read_csv(RESULTS / "human_0M_residues.csv")
+human_150 = pd.read_csv(RESULTS / "human_150_residues.csv")
+pig_0M = pd.read_csv(RESULTS / "pig_0M_residues.csv")
+pig_150 = pd.read_csv(RESULTS / "pig_150_residues.csv")
 
 # ---------- Part 1: human vs pig at the same salt (0.15 M) ----------
 # Residue numbers differ between species, so we just list them side by side.
@@ -47,7 +54,7 @@ def salt_check(no_salt, salt, name):
     print(m.sort_values("potential_150", ascending=False).head(15)[cols].to_string(index=False))
     print()
 
-    m.to_csv(name + "_salt_check.csv", index=False)
+    m.to_csv(RESULTS / (name + "_salt_check.csv"), index=False)
 
 salt_check(human_0M, human_150, "human")
 salt_check(pig_0M, pig_150, "pig")
