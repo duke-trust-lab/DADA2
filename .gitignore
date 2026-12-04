@@ -16,3 +16,7 @@ structure_prediction/af3_outputs/
 # fake-model test runs
 llm_runner/runs_mock/
 surface_analysis/apbs_outputs/*.dx
+
+# isolated sequence replay environments and outputs
+.venv-sequence/
+sequence_analysis/runs/

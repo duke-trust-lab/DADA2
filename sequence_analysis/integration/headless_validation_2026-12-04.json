@@ -1,0 +1,31 @@
+{
+  "checked_on": "2026-12-04",
+  "base_commit": "d609824",
+  "execution": "Fresh headless replay of the frozen 2026-11-09 scientific analysis; not new experimental evidence.",
+  "python": "3.12",
+  "dependencies": "sequence_analysis/requirements.txt",
+  "status": "completed",
+  "notebook_sha256": "a4d54b3a6d7c758be7bf667457ab7c3953cf930270e1fd7937c2a22f238fe2e4",
+  "regression_tables": [
+    "Human_Pig_Residue_Correspondence.csv",
+    "Sequence_to_Structure_Residue_Mapping.csv",
+    "alignment_sensitivity.csv",
+    "all_149_substitutions_annotated.csv",
+    "all_differences.csv",
+    "candidate_evidence_cards.csv",
+    "candidate_sites.csv",
+    "catalytic_neighborhood_distances_all_chains.csv",
+    "feature_residue_correspondence.csv",
+    "functional_site_summary.csv",
+    "glycosylation_motif_comparison.csv",
+    "human_feature_provenance.csv",
+    "human_to_pig.csv",
+    "pig_to_human.csv",
+    "structure_coverage_all_positions.csv"
+  ],
+  "baseline_summary_match": true,
+  "contract_tests_passed": 4,
+  "integration_verifier": "passed; 48 archived artifact hashes checked",
+  "llm_dry_run": "A0-A4 passed without placeholders; no API calls",
+  "archived_runs": "Three runs per condition A0-A4; 15 runs and 41 hypotheses total; outputs unchanged."
+}
