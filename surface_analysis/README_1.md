@@ -37,12 +37,15 @@ Segments 151-156 and 509-510 (human) were excluded because their human-pig align
 ```
 surface_analysis/
 ├── README.md                  this file
+├── APBS_SETTINGS.md           preparation and electrostatics settings, and what is missing
 ├── requirements.txt           numpy, pandas, scipy
 ├── scripts/
 │   ├── renumber_pqr.py        renumber a .pqr to UniProt numbers (coordinates unchanged)
 │   ├── surface_findings.py    per-residue surface potential from a .pqr + APBS .dx
-│   └── compare.py             human vs pig lists and salt check (0 M vs 0.15 M)
-├── inputs/                    .pqr files (original and UniProt-renumbered), APBS settings
+│   ├── compare.py             human vs pig lists and salt check (0 M vs 0.15 M)
+│   ├── build_aligned_surface.py   human-pig aligned table (needs no .dx)
+│   └── verify_surf_records.py     recompute every number in SURF-01..07
+├── inputs/                    .pqr files (original and UniProt-renumbered)
 ├── apbs_outputs/              APBS .dx maps (NOT in git; see below)
 └── results/
     ├── human_0M_residues.csv, human_150_residues.csv
@@ -50,6 +53,10 @@ surface_analysis/
     ├── human_salt_check.csv,  pig_salt_check.csv
     └── human_pig_aligned_surface_potential.csv
 ```
+
+`inputs/` holds the `.pqr` files only. The APBS and PDB2PQR settings are not in
+this repository; `APBS_SETTINGS.md` records what is known, what was derived from
+the `.pqr` files, and what still has to be recovered.
 
 ### APBS maps (.dx)
 
@@ -82,26 +89,52 @@ Checked against the UniProt sequences for every surface residue (human 441/441, 
 
 ## 6. How to reproduce
 
-Download the `.dx` maps first (see section 3). Then, from inside `surface_analysis/`:
+### Without the .dx maps (nothing to download)
+
+Everything below the per-residue tables can be rebuilt from files already in
+this repository. Run from inside `surface_analysis/`:
 
 ```bash
 pip install -r requirements.txt
 
-# 1. renumber to UniProt
-python scripts/renumber_pqr.py inputs/human.pqr inputs/human_uniprot.pqr 29
-python scripts/renumber_pqr.py inputs/pig.pqr   inputs/pig_uniprot.pqr   24
+# rebuild the human-pig aligned table (199 positions sampled in both species)
+python3 scripts/build_aligned_surface.py
 
-# 2. per-residue surface potential (writes <label>_residues.csv in the current folder)
-python scripts/surface_findings.py inputs/human_uniprot.pqr apbs_outputs/human_0M.dx  human_0M
-python scripts/surface_findings.py inputs/human_uniprot.pqr apbs_outputs/human_150.dx human_150
-python scripts/surface_findings.py inputs/pig_uniprot.pqr   apbs_outputs/pig_0M.dx    pig_0M
-python scripts/surface_findings.py inputs/pig_uniprot.pqr   apbs_outputs/pig_150.dx   pig_150
+# recompute every number quoted in SURF-01 .. SURF-07 and compare
+python3 scripts/verify_surf_records.py
 
-# 3. human vs pig lists and salt check
-python scripts/compare.py
+# human vs pig lists and the 0 M / 0.15 M salt check
+python3 scripts/compare.py
 ```
 
-Then move the new CSV files into `results/`.
+`verify_surf_records.py` reports PASS or MISMATCH per claim and changes nothing.
+As of 2026-12-03 all 48 numeric claims reproduce.
+
+### From the .dx maps (full rerun)
+
+Download the four maps into `apbs_outputs/` first (see section 3), then:
+
+```bash
+# 1. renumber to UniProt  (already done; inputs/*_uniprot.pqr are committed)
+python3 scripts/renumber_pqr.py inputs/human.pqr inputs/human_uniprot.pqr 29
+python3 scripts/renumber_pqr.py inputs/pig.pqr   inputs/pig_uniprot.pqr   24
+
+# 2. per-residue surface potential
+#    NOTE: surface_findings.py writes <label>_residues.csv into the CURRENT
+#    folder, so run it from results/ or move the four files there afterwards.
+cd results
+python3 ../scripts/surface_findings.py ../inputs/human_uniprot.pqr ../apbs_outputs/human_0M.dx  human_0M
+python3 ../scripts/surface_findings.py ../inputs/human_uniprot.pqr ../apbs_outputs/human_150.dx human_150
+python3 ../scripts/surface_findings.py ../inputs/pig_uniprot.pqr   ../apbs_outputs/pig_0M.dx    pig_0M
+python3 ../scripts/surface_findings.py ../inputs/pig_uniprot.pqr   ../apbs_outputs/pig_150.dx   pig_150
+cd ..
+
+# 3. then the three commands in the section above
+```
+
+Regenerating the `.dx` maps themselves is **not currently possible from this
+repository**, because the APBS and PDB2PQR settings were never recorded. See
+`APBS_SETTINGS.md`.
 
 ## 7. Limitations
 
@@ -113,6 +146,37 @@ Then move the new CSV files into `results/`.
 
 ## 8. Open items
 
-- Second-person check of SURF-01 to SURF-07.
+- **Second-person check of SURF-01 to SURF-07.** The *numeric* half is now done:
+  `scripts/verify_surf_records.py` recomputes all 48 stated values from the
+  repository and all 48 reproduce (2026-12-03). What a second person still has
+  to judge is the non-numeric half — whether the regions were sensibly chosen,
+  whether observation and interpretation are properly separated, and whether the
+  limitations are complete.
 - Visual check in PyMOL that human Arg395 and His391 form one exposed surface patch.
+- Recover the APBS and PDB2PQR settings (`APBS_SETTINGS.md`, section 4).
 - Replace the placeholder `../llm_runner/evidence/surface_evidence_A2.md` with the checked package after team agreement.
+
+### Do not edit the frozen records without reading this
+
+`llm_runner/evidence/surface_evidence_records_DRAFT.csv` and the package built
+from it, `surface_evidence_A2.md`, are **inputs to the 15 formal LLM runs that
+have already been executed**. Editing either one makes the saved runs no longer
+correspond to the evidence they were given, which breaks the A0–A4 comparison
+the whole study rests on.
+
+Everything added in this track on 2026-12-03 — the aligned table, the
+verification script, the settings record, the `compare.py` path fix — was built
+so that it touches none of those files. The check is mechanical:
+
+```bash
+python3 ../llm_runner/runner/llm_runner.py dry-run
+```
+
+The A0–A4 hashes it prints must stay at `568fb971e171`, `b7507f8dcfca`,
+`607433a7ae05`, `95c2c4bc389a`, `2a5582c6ad16`. If a hash changes, the frozen
+input changed and the formal runs are no longer valid for it.
+
+If the remaining review finds a genuine error in a SURF record, do not silently
+correct it. Record it as an erratum next to the runs and state it in the
+report's limitations, or re-freeze and re-run the affected conditions as a
+deliberate decision of the team.
